@@ -10,9 +10,9 @@ const UsageInstructions = () => {
         <p>
           To interact with the Pulsar Portal's API via a command line tool in
           your terminal, you can use{" "}
-          <a href="https://psrdb.readthedocs.io/en/latest/index.html">PSRDB</a>{" "}
-          with a token. Otherwise, you can manually make requests to the API
-          with your token:
+          <a href="https://gitlab.com/CAS-eResearch/GWDC/psrdb2">PSRDB</a> with
+          a token. Otherwise, you can manually make requests to the API with
+          your token:
         </p>
         <pre className="bg-light p-3 rounded">
           {`# Using curl
