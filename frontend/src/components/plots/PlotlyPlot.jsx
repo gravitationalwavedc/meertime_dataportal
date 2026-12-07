@@ -129,10 +129,12 @@ const PlotlyPlot = ({
 
   return (
     <>
-      <p className="text-muted text-primary-600">
-        {activePlot === "Timing Residuals"
-          ? `Showing ${data.length} of ${totalToaCount} Time of Arrivals.`
-          : null}
+      <div className="text-muted text-primary-600">
+        {activePlot === "Timing Residuals" ? (
+          <p>
+            Showing {data.length} of {totalToaCount} Time of Arrivals.
+          </p>
+        ) : null}
         {activePlot === "Timing Residuals" && (
           <ul>
             {Object.keys(wrmsValues).map((band) => (
@@ -142,7 +144,8 @@ const PlotlyPlot = ({
             ))}
           </ul>
         )}
-      </p>
+        <p>The marker size is linearly related to integration time.</p>
+      </div>
       <Plot
         data={plotlyData}
         layout={{

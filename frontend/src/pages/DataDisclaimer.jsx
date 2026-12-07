@@ -10,7 +10,7 @@ const DataDisclaimer = () => {
             <Card.Body>
               <p className="mb-3">
                 The details of how the data provided by the Pulsar Portal were
-                produced are provided in Bailes et al. 2026 (in prep.) and{" "}
+                produced are provided in Bailes et al. 2026 (submitted) and{" "}
                 <a href="https://ui.adsabs.harvard.edu/abs/2020PASA...37...28B/abstract">
                   Bailes et al. 2020
                 </a>
@@ -24,7 +24,7 @@ const DataDisclaimer = () => {
                 archives we provide or use official data releases (see below).
                 You can <a href="/contact-us/">contact us</a> for assistance in
                 this matter. We provide below some helpful links which are also
-                described in Bailes et al. 2026 (in prep).
+                described in Bailes et al. 2026 (submitted).
               </p>
               <div className="p-3 border rounded bg-light mb-3">
                 <p className="mb-2">Data Download Types (MeerKAT only):</p>
@@ -102,11 +102,11 @@ const DataDisclaimer = () => {
                   </li>
                   <li>
                     <a
-                      href="https://github.com/OZGrav/psrdb"
+                      href="https://gitlab.com/CAS-eResearch/GWDC/psrdb2"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      PSRDB: a command-line tool to access the Pulsar Portal
+                      PSRD2: a command-line tool to access the Pulsar Portal
                       database's <a href="/api-tokens/">API</a>
                     </a>
                   </li>

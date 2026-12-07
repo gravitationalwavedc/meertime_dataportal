@@ -16,7 +16,8 @@ const DataUsage = () => {
                 first read our <a href="/data-disclaimer/">disclaimer</a>. In
                 your publications, first, please cite the project from which the
                 data is taken. Then, please acknowledge the Pulsar Portal,
-                citing its URL and our publication (Bailes et al. 2026 in prep).
+                citing its URL and our publication (Bailes et al. 2026
+                submitted).
               </p>
               <div className="p-3 border rounded bg-light">
                 <p className="mb-2">Links:</p>
